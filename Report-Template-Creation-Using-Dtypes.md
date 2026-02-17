@@ -198,10 +198,6 @@ So:
 - Prefer explicit list form over comma-separated strings for readability.
 - Keep section/validator references resolvable to avoid export surprises.
 
-## 1. Import or define a new Report Template
-
-Using a new report template means adding the report template to the
-
 # Report Template YAML Constraints
 
 This next part defines the concrete YAML contract for report-template data in `lx_dtypes`.
